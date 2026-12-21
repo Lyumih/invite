@@ -1,6 +1,6 @@
 {
   "name": "invite_app",
-  "version": "0.0.1",
+  "version": "0.0.20261221164001",
   "exports": {
     "node": {
       "import": "./node.mjs",
@@ -14,6 +14,10 @@
   "module": "./web.mjs",
   "browser": "./web.js",
   "types": "./web.d.ts",
+  "dependencies": {
+    "autoinstall": "*",
+    "jsdom": "*"
+  },
   "keywords": [
     "$invite_app",
     "$invite",
@@ -231,9 +235,5 @@
     "$mol_error_enriched",
     "$mol_error_fence",
     "$mol_dom_parse"
-  ],
-  "dependencies": {
-    "autoinstall": "*",
-    "jsdom": "*"
-  }
+  ]
 }
