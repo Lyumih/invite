@@ -1,6 +1,6 @@
 {
   "name": "invite_app",
-  "version": "0.0.20261225143213",
+  "version": "0.0.20261226135823",
   "exports": {
     "node": {
       "import": "./node.mjs",
